@@ -24,6 +24,7 @@ public class EnregistrerNaissanceTests
             Maintenant.AddHours(-5).UtcDateTime,
             "CHU Sainte-Justine",
             "Montréal",
+            "Montréal",
             3400,
             50.5m,
             new ParentCommande("Marie", "Tremblay", new DateOnly(1994, 3, 2)),

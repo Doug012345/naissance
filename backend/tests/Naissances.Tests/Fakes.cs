@@ -14,6 +14,17 @@ internal sealed class DepotNaissancesFactice : INaissanceRepository
     public Task<Naissance?> ObtenirAsync(Guid id, CancellationToken ct) =>
         Task.FromResult(Naissance?.Id == id ? Naissance : null);
 
+    public Task<int> CompterDelivrancesAsync(Guid naissanceId, CancellationToken ct) =>
+        Task.FromResult(0);
+
+    public void AjouterDelivrance(DelivranceCertificat delivrance)
+    {
+    }
+
+    public void AjouterRectification(RectificationNaissance rectification)
+    {
+    }
+
     public void DefinirVersionAttendue(Naissance naissance, byte[] version)
     {
     }
